@@ -19,15 +19,16 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 
-"
+
 def dec(n):
+   
     return bin(n) 
     
 d=int(input())
 
 binary_number = dec(d)
 
-print(binary_number)"
+print(binary_number)
 ## Output
 <img width="886" height="265" alt="438883345-598f884c-a969-4be1-9d17-3b669e9dd712" src="https://github.com/user-attachments/assets/efa56999-cf33-41db-916c-638037cf4fa4" />
 
